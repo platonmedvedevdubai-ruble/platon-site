@@ -1,0 +1,24 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Local Claude config (memory, sessions, settings)
+.claude/
+.claude.json
+.cache/
+
+# Misc dotfiles unrelated to the site
+.bashrc
+.profile
+.ssh/
+.local/
+
+# Temp / build artifacts
+*.zip
+*.log
+node_modules/
